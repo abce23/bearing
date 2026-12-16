@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#1280c4"/><stop offset="1" stop-color="#0c67a4"/></linearGradient>
+<linearGradient id="wt" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf1f7"/></linearGradient>
+</defs>
+<rect width="100" height="100" rx="22.4" ry="22.4" fill="url(#bg)"/>
+<g fill="url(#wt)" fill-rule="evenodd">
+<path d="M50.0,50.0 m-33.000,0 a33.000,33.000 0 1,0 66.000,0 a33.000,33.000 0 1,0 -66.000,0 M50.0,50.0 m-27.984,0 a27.984,27.984 0 1,0 55.968,0 a27.984,27.984 0 1,0 -55.968,0"/>
+<path d="M50.0,50.0 m-17.226,0 a17.226,17.226 0 1,0 34.452,0 a17.226,17.226 0 1,0 -34.452,0 M50.0,50.0 m-15.180,0 a15.180,15.180 0 1,0 30.360,0 a15.180,15.180 0 1,0 -30.360,0"/>
+</g>
+<g fill="url(#wt)"><circle cx="50.000" cy="27.329" r="4.422"/><circle cx="59.837" cy="29.574" r="4.422"/><circle cx="67.725" cy="35.865" r="4.422"/><circle cx="72.103" cy="44.955" r="4.422"/><circle cx="72.103" cy="55.045" r="4.422"/><circle cx="67.725" cy="64.135" r="4.422"/><circle cx="59.837" cy="70.426" r="4.422"/><circle cx="50.000" cy="72.671" r="4.422"/><circle cx="40.163" cy="70.426" r="4.422"/><circle cx="32.275" cy="64.135" r="4.422"/><circle cx="27.897" cy="55.045" r="4.422"/><circle cx="27.897" cy="44.955" r="4.422"/><circle cx="32.275" cy="35.865" r="4.422"/><circle cx="40.163" cy="29.574" r="4.422"/></g>
+<text x="49.91" y="94.2" text-anchor="middle"
+ font-family="Bahnschrift, Segoe UI" font-size="9.14" font-weight="600"
+ letter-spacing="0.18" fill="#ffffff">Bearing</text>
+</svg>
